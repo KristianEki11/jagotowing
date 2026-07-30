@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import Image from 'next/image';
+import SkeletonImage from '@/components/ui/SkeletonImage';
 import Link from 'next/link';
 import Breadcrumb from '@/components/ui/Breadcrumb';
 import SectionTitle from '@/components/ui/SectionTitle';
@@ -31,7 +31,7 @@ export default function ArmadaPage() {
           {FLEET_UNITS.map((fleet) => (
             <div key={fleet.id} className="card-jago overflow-hidden flex flex-col group">
               <div className="relative h-64 w-full">
-                <Image
+                <SkeletonImage
                   src={fleet.image}
                   alt={fleet.title}
                   fill

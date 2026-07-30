@@ -6,7 +6,7 @@ import { SERVICES } from '@/data/services';
 import SectionTitle from '@/components/ui/SectionTitle';
 import ServiceCard from '@/components/ui/ServiceCard';
 import StatsBar from '@/components/ui/StatsBar';
-import Image from 'next/image';
+import SkeletonImage from '@/components/ui/SkeletonImage';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { getWhatsAppUrl } from '@/data/site';
@@ -59,15 +59,14 @@ export default function Home() {
       {/* 1. Hero Section */}
       <section id="beranda" className="relative min-h-[80vh] md:min-h-[90vh] flex items-center justify-center pt-20">
         <div className="absolute inset-0 z-0">
-          <Image 
+          <SkeletonImage 
             src={assetUrl("/assets/foto/ADN02266.jpg")}
             alt="Jago Towing Hero"
             fill
             className="object-cover"
             priority
-            loading="eager"
           />
-          <div className="absolute inset-0 bg-jago-black/70 bg-gradient-to-t from-jago-black via-jago-black/60 to-transparent z-10" />
+          <div className="absolute inset-0 bg-jago-black/70 bg-gradient-to-t from-jago-black via-jago-black/60 to-transparent z-20 pointer-events-none" />
         </div>
 
         <motion.div 
@@ -135,7 +134,7 @@ export default function Home() {
               {...fadeInUp}
             >
               <div className="absolute inset-0 z-0 opacity-20 group-hover:opacity-30 transition-opacity">
-                <Image 
+                <SkeletonImage 
                   src={SERVICES[3].image} 
                   alt={SERVICES[3].title} 
                   fill 
@@ -212,7 +211,7 @@ export default function Home() {
                 {...fadeInUp}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
               >
-                <Image 
+                <SkeletonImage 
                   src={unit.image}
                   alt={unit.title}
                   fill
@@ -244,7 +243,7 @@ export default function Home() {
                 {...fadeInUp}
                 transition={{ duration: 0.4, delay: i * 0.1 }}
               >
-                <Image 
+                <SkeletonImage 
                   src={assetUrl(`/assets/foto/ADN022${num}.jpg`)}
                   alt={`Galeri Operasional Jago Towing ${i+1}`}
                   fill

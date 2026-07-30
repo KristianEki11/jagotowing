@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import SkeletonImage from '@/components/ui/SkeletonImage';
 import Link from 'next/link';
 import Breadcrumb from '@/components/ui/Breadcrumb';
 import SectionTitle from '@/components/ui/SectionTitle';
@@ -17,7 +17,7 @@ export default function ServiceDetailPage({ service }: ServiceDetailPageProps) {
   return (
     <main className="min-h-screen bg-jago-black pb-16 text-jago-text">
       <section className="relative isolate min-h-[28rem] overflow-hidden border-b border-jago-border pt-20 sm:min-h-[32rem]">
-        <Image
+        <SkeletonImage
           src={service.image}
           alt={service.imageAlt}
           fill
@@ -25,7 +25,7 @@ export default function ServiceDetailPage({ service }: ServiceDetailPageProps) {
           sizes="100vw"
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-jago-black via-jago-black/75 to-jago-black/20" />
+        <div className="absolute inset-0 bg-gradient-to-t from-jago-black via-jago-black/75 to-jago-black/20 z-20 pointer-events-none" />
         <div className="container-jago relative flex min-h-[28rem] flex-col justify-end pb-10 pt-12 sm:min-h-[32rem] sm:pb-14">
           <Breadcrumb
             inverse
