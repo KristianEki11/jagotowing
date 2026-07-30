@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --background: #111111;
+    --foreground: #f5f5f5;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    @apply bg-jago-black text-jago-text antialiased;
+    overflow-x: clip;
+    font-family: var(--font-dm-sans), 'DM Sans', sans-serif;
+  }
+
+  ::selection {
+    @apply bg-primary-container text-white;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-primary-container ring-offset-2 ring-offset-jago-black;
+  }
+
+  ::-webkit-scrollbar {
+    width: 0.5rem;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-jago-black;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply rounded bg-jago-border;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-jago-outline-variant;
+  }
+}
+
+@layer components {
+  .container-jago {
+    @apply mx-auto w-full max-w-container px-5 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply px-0 py-16 md:py-20 lg:py-24;
+  }
+
+  .card-jago {
+    @apply rounded-lg border border-jago-border bg-jago-card transition-colors duration-200;
+  }
+
+  .card-jago:hover {
+    @apply border-primary-container;
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-11 items-center justify-center rounded bg-primary-container px-6 py-3 text-sm font-bold uppercase tracking-[0.12em] text-white transition duration-200 hover:scale-[1.02] hover:bg-jago-red-hover;
+  }
+
+  .btn-secondary {
+    @apply inline-flex min-h-11 items-center justify-center rounded border border-primary-container px-6 py-3 text-sm font-bold uppercase tracking-[0.12em] text-jago-text transition duration-200 hover:scale-[1.02] hover:bg-primary-container hover:text-white;
+  }
+
+  .accent-bar {
+    @apply h-10 w-1 shrink-0 bg-primary-container;
+  }
+
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.16em] text-primary-container;
+  }
+
+  .field-label {
+    @apply mb-2 block text-sm font-medium text-jago-text;
+  }
+
+  .field-control {
+    @apply block w-full rounded-lg border border-jago-border bg-jago-black px-4 py-3 text-white placeholder:text-jago-text-secondary transition-colors focus:border-primary-container;
+  }
+
+  /* Responsive text utilities */
+  .text-responsive-display {
+    @apply text-3xl font-heading font-bold uppercase leading-none tracking-tight;
+    @apply sm:text-4xl md:text-5xl lg:text-[64px] xl:text-[80px];
+  }
+
+  .text-responsive-headline {
+    @apply text-2xl font-heading font-bold uppercase tracking-wide;
+    @apply sm:text-3xl md:text-4xl;
+  }
+
+  /* Animations */
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out forwards;
+  }
+
+  .animate-bounce-in {
+    animation: bounceIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+  }
+
+  /* Glassmorphism card variant */
+  .card-glass {
+    @apply rounded-lg border border-white/10 bg-white/5 backdrop-blur-md;
+  }
+
+  /* Gradient text */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-white via-white to-jago-text-variant;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(1.5rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounceIn {
+  0% { opacity: 0; transform: scale(0.3); }
+  50% { opacity: 1; transform: scale(1.05); }
+  70% { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); opacity: 0.5; }
+  80%, 100% { transform: scale(1.5); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
