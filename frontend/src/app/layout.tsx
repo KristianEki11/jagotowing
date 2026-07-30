@@ -4,6 +4,7 @@ import Footer from '@/components/layout/Footer';
 import Navbar from '@/components/layout/Navbar';
 import WhatsAppFloat from '@/components/layout/WhatsAppFloat';
 import { SITE } from '@/data/site';
+import { assetUrl } from '@/lib/assets';
 import './globals.css';
 
 const barlowCondensed = Barlow_Condensed({
@@ -29,9 +30,9 @@ export const metadata: Metadata = {
   description:
     'Jasa towing mobil, motor besar, dan alat berat terpercaya di Indonesia. Melayani Jawa, Bali, Kalimantan, dan Sumatera.',
   icons: {
-    icon: '/logo-nobg.png',
-    shortcut: '/logo-nobg.png',
-    apple: '/logo-nobg.png',
+    icon: assetUrl('/logo-nobg.png'),
+    shortcut: assetUrl('/logo-nobg.png'),
+    apple: assetUrl('/logo-nobg.png'),
   },
   keywords: [
     'jasa towing',
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     title: 'Jago Towing | Layanan Towing 24 Jam',
     description: 'Towing profesional untuk mobil, motor besar, dan alat berat.',
-    images: [{ url: '/assets/foto/ADN02266.jpg' }],
+    images: [{ url: assetUrl('/assets/foto/ADN02266.jpg') }],
   },
   twitter: {
     card: 'summary_large_image',

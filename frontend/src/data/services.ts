@@ -1,3 +1,5 @@
+import { assetUrl } from '@/lib/assets';
+
 export type ServiceSlug =
   | 'towing-mobil'
   | 'towing-hidrolis'
@@ -41,7 +43,7 @@ export const SERVICES: readonly ServiceDetail[] = [
     metadataDescription:
       'Layanan towing mobil profesional dan aman mencakup area Jawa, Bali, Sumatera, dan Kalimantan.',
     eyebrow: 'Layanan Utama',
-    image: '/assets/foto/ADN02271.jpg',
+    image: assetUrl('/assets/foto/ADN02271.jpg'),
     imageAlt: 'Armada Jago Towing mengangkut mobil',
     contentTitle: 'Tentang Layanan',
     content: [
@@ -101,7 +103,7 @@ export const SERVICES: readonly ServiceDetail[] = [
     metadataDescription:
       'Layanan towing hidrolis untuk mobil ceper, sport, dan kendaraan dengan ground clearance rendah.',
     eyebrow: 'Zero Angle Loading',
-    image: '/assets/foto/ADN02280.jpg',
+    image: assetUrl('/assets/foto/ADN02280.jpg'),
     imageAlt: 'Armada towing hidrolis Jago Towing',
     contentTitle: 'Teknologi Zero Angle Loading',
     contentSubtitle: 'Solusi aman untuk kendaraan dengan ground clearance rendah',
@@ -151,7 +153,7 @@ export const SERVICES: readonly ServiceDetail[] = [
     metadataDescription:
       'Layanan pengiriman motor gede, Harley Davidson, dan sportbike dengan sistem tie-down khusus dan wheel chocks.',
     eyebrow: 'Motor Besar dan Koleksi',
-    image: '/assets/foto/ADN02290.jpg',
+    image: assetUrl('/assets/foto/ADN02290.jpg'),
     imageAlt: 'Pengiriman motor besar oleh Jago Towing',
     contentTitle: 'Pengiriman Moge Aman dan Profesional',
     contentSubtitle: 'Harley Davidson, sportbike, hingga motor custom',
@@ -220,7 +222,7 @@ export const SERVICES: readonly ServiceDetail[] = [
     metadataDescription:
       'Layanan ekspedisi alat berat, forklift, excavator, dan transportasi mass fleet antar kota dan lintas pulau.',
     eyebrow: 'B2B dan Proyek Skala Besar',
-    image: '/assets/foto/ADN02262.jpg',
+    image: assetUrl('/assets/foto/ADN02262.jpg'),
     imageAlt: 'Armada Jago Towing untuk ekspedisi alat berat',
     contentTitle: 'Logistik yang Terencana dan Terkendali',
     contentSubtitle: 'Transportasi alat berat untuk proyek, industri, dan kebutuhan B2B',

@@ -10,6 +10,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { getWhatsAppUrl } from '@/data/site';
+import { assetUrl } from '@/lib/assets';
 
 const ICONS: Record<string, React.ReactNode> = {
   verified: (
@@ -59,7 +60,7 @@ export default function Home() {
       <section id="beranda" className="relative min-h-[80vh] md:min-h-[90vh] flex items-center justify-center pt-20">
         <div className="absolute inset-0 z-0">
           <Image 
-            src="/assets/foto/ADN02266.jpg"
+            src={assetUrl("/assets/foto/ADN02266.jpg")}
             alt="Jago Towing Hero"
             fill
             className="object-cover"
@@ -244,7 +245,7 @@ export default function Home() {
                 transition={{ duration: 0.4, delay: i * 0.1 }}
               >
                 <Image 
-                  src={`/assets/foto/ADN022${num}.jpg`}
+                  src={assetUrl(`/assets/foto/ADN022${num}.jpg`)}
                   alt={`Galeri Operasional Jago Towing ${i+1}`}
                   fill
                   className="object-cover transform-gpu transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:scale-105"

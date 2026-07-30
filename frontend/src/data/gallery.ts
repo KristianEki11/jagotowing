@@ -1,3 +1,5 @@
+import { assetUrl } from '@/lib/assets';
+
 export const GALLERY_CATEGORIES = [
   'Semua',
   'Towing Mobil',
@@ -34,44 +36,44 @@ export const GALLERY_PHOTOS: readonly GalleryPhoto[] = [
 
     return {
       id: filename,
-      src: `/assets/foto/${filename}`,
+      src: assetUrl(`/assets/foto/${filename}`),
       alt: `Dokumentasi ${category.toLowerCase()} Jago Towing`,
       category,
     };
   }),
   {
     id: 'ADN02286-2.jpg',
-    src: '/assets/foto/ADN02286-2.jpg',
+    src: assetUrl('/assets/foto/ADN02286-2.jpg'),
     alt: 'Dokumentasi armada Jago Towing',
     category: 'Armada',
   },
   {
     id: '3731712371869.jpg',
-    src: '/assets/foto/3731712371869.jpg',
+    src: assetUrl('/assets/foto/3731712371869.jpg'),
     alt: 'Dokumentasi towing mobil Jago Towing',
     category: 'Towing Mobil',
   },
   {
     id: '4161609376943.jpg',
-    src: '/assets/foto/4161609376943.jpg',
+    src: assetUrl('/assets/foto/4161609376943.jpg'),
     alt: 'Dokumentasi unit armada Jago Towing',
     category: 'Armada',
   },
   {
     id: '4491609377091.jpg',
-    src: '/assets/foto/4491609377091.jpg',
+    src: assetUrl('/assets/foto/4491609377091.jpg'),
     alt: 'Dokumentasi towing hidrolis Jago Towing',
     category: 'Towing Hidrolis',
   },
   {
     id: '5111613531329.jpg',
-    src: '/assets/foto/5111613531329.jpg',
+    src: assetUrl('/assets/foto/5111613531329.jpg'),
     alt: 'Dokumentasi towing moge Jago Towing',
     category: 'Towing Moge',
   },
   {
     id: '7541712371848.jpg',
-    src: '/assets/foto/7541712371848.jpg',
+    src: assetUrl('/assets/foto/7541712371848.jpg'),
     alt: 'Dokumentasi pengangkutan alat berat Jago Towing',
     category: 'Alat Berat',
   },

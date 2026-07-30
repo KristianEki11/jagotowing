@@ -1,10 +1,12 @@
+import { assetUrl } from '@/lib/assets';
+
 export const FLEET_UNITS = [
-  { id: 'nmr-01', title: 'Isuzu Elf NMR 01', image: '/assets/foto/ADN02262.jpg' },
-  { id: 'nmr-02', title: 'Isuzu Elf NMR 02', image: '/assets/foto/ADN02263.jpg' },
-  { id: 'nmr-03', title: 'Isuzu Elf NMR 03', image: '/assets/foto/ADN02264.jpg' },
-  { id: 'nmr-04', title: 'Isuzu Elf NMR 04', image: '/assets/foto/ADN02265.jpg' },
-  { id: 'nmr-05', title: 'Isuzu Elf NMR 05', image: '/assets/foto/ADN02266.jpg' },
-  { id: 'nmr-06', title: 'Isuzu Elf NMR 06', image: '/assets/foto/ADN02267.jpg' },
+  { id: 'nmr-01', title: 'Isuzu Elf NMR 01', image: assetUrl('/assets/foto/ADN02262.jpg') },
+  { id: 'nmr-02', title: 'Isuzu Elf NMR 02', image: assetUrl('/assets/foto/ADN02263.jpg') },
+  { id: 'nmr-03', title: 'Isuzu Elf NMR 03', image: assetUrl('/assets/foto/ADN02264.jpg') },
+  { id: 'nmr-04', title: 'Isuzu Elf NMR 04', image: assetUrl('/assets/foto/ADN02265.jpg') },
+  { id: 'nmr-05', title: 'Isuzu Elf NMR 05', image: assetUrl('/assets/foto/ADN02266.jpg') },
+  { id: 'nmr-06', title: 'Isuzu Elf NMR 06', image: assetUrl('/assets/foto/ADN02267.jpg') },
 ] as const;
 
 export const FLEET_FEATURES = [

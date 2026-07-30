@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
+import { assetUrl } from '@/lib/assets';
 import { getWhatsAppUrl, NAV_ITEMS } from '@/data/site';
 
 export default function Navbar() {
@@ -51,7 +52,7 @@ export default function Navbar() {
           onClick={() => setIsOpen(false)}
         >
           <Image
-            src="/logo-nobg.png"
+            src={assetUrl('/logo-nobg.png')}
             alt="Logo Jago Towing"
             width={120}
             height={60}

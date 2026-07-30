@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import { assetUrl } from '@/lib/assets';
 import { NAV_ITEMS, SITE } from '@/data/site';
 
 export default function Footer() {
@@ -9,7 +10,7 @@ export default function Footer() {
         <section>
           <Link href="/" className="inline-block">
             <Image
-              src="/logo-nobg.png"
+              src={assetUrl('/logo-nobg.png')}
               alt="Logo Jago Towing"
               width={140}
               height={70}
